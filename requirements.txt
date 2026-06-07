@@ -1,0 +1,5 @@
+nicegui>=2.0
+httpx>=0.27
+python-dotenv
+# pydantic optional (kept for future structured config)
+pydantic
